@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jalaj Kumar Gaur, Full Stack Engineer</title>
+<meta name="description" content="Full stack engineer in Bengaluru working with React, React Native, Node.js and AWS. SDE 2 at Groww.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6ff;--card:#fff;--ink:#0d1640;--soft:#4b557e;--line:#cfd7f2;--blue:#1f35d6;--sun:#ffb81f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0a1033;--card:#121a47;--ink:#eef1ff;--soft:#b0b9e4;--line:#2a356e;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.05;letter-spacing:-.02em}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+header{background:var(--blue);color:#fff;padding-bottom:72px}
+nav{display:flex;flex-wrap:wrap;gap:22px;padding:22px 0;font-weight:600;font-size:15px}
+nav b{margin-right:auto}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(3rem,10vw,7.4rem);font-weight:800;margin:48px 0 20px}
+.lead{max-width:58ch;font-size:1.2rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 56px}
+.btn{font:600 16px Figtree,sans-serif;padding:12px 22px;border-radius:40px;border:2px solid #fff;background:none;color:#fff;cursor:pointer;text-decoration:none}
+.btn.main{background:var(--sun);border-color:var(--sun);color:#0d1640}
+.trace{background:#0d1a7a;border-radius:20px;padding:26px}
+.trace-head{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:20px}
+.nodes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.node{font:600 15px/1.3 Figtree,sans-serif;text-align:left;color:#fff;background:none;border:2px solid #5c6be0;border-radius:12px;padding:14px;cursor:pointer;transition:.25s}
+.node small{display:block;font-weight:400;opacity:.8}
+.node.on{background:var(--sun);border-color:var(--sun);color:#0d1640;transform:translateY(-6px)}
+#explain{margin-top:20px;min-height:3.4em;max-width:70ch}
+section{padding-top:96px}
+h2{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800;margin-bottom:32px}
+h3{font-size:1.55rem;font-weight:800}
+.stats{display:flex;flex-wrap:wrap;gap:28px 56px;list-style:none}
+.stats li{max-width:210px;color:var(--soft);line-height:1.4}
+.stats strong{display:block;font:800 3.4rem/1.1 "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.job{display:grid;grid-template-columns:240px 1fr;gap:12px 32px;padding:32px 0;border-top:2px solid var(--line)}
+.job p{color:var(--soft)}
+ul.pts{padding-left:20px}ul.pts li{margin-bottom:8px;max-width:68ch}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+details{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:24px}
+details:first-child{grid-column:1/-1;background:var(--sun);border-color:var(--sun);color:#0d1640}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary p{margin-top:8px}
+summary span{display:inline-block;margin-top:12px;font-weight:600;text-decoration:underline}
+details[open] summary span{display:none}
+details ul{margin-top:16px}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:18px 32px}
+.skills dt{font-weight:600}.skills dd{color:var(--soft)}
+footer{margin-top:110px;background:var(--blue);color:#fff;padding:72px 0 40px}
+footer h2{margin-bottom:12px}
+@media(max-width:760px){.nodes,.projects,.job,.skills{grid-template-columns:1fr}.node.on{transform:translateX(6px)}.skills{gap:4px}.skills dd{margin-bottom:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><b>Jalaj Kumar Gaur</b><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<h1>I build the flows people can’t afford to get stuck in.</h1>
+<p class="lead">I’m Jalaj, a full stack engineer in Bengaluru and SDE 2 at Groww, where I work on onboarding, Demat accounts and KYC with React, React Native and Node.js.</p>
+<div class="btns"><a class="btn main" href="mailto:j3d6g2000@gmail.com">Email me</a><a class="btn" href="resume.pdf" download>Download résumé</a></div>
+<div class="trace">
+<div class="trace-head"><h3>Follow a KYC document through the stack</h3><button class="btn main" id="run">Upload a document</button></div>
+<div class="nodes">
+<button class="node">App<small>React Native</small></button>
+<button class="node">API<small>Node.js</small></button>
+<button class="node">Storage<small>AWS S3</small></button>
+<button class="node">Processing<small>AWS Lambda</small></button>
+<button class="node">Record<small>PostgreSQL</small></button>
+</div>
+<p id="explain" aria-live="polite">Press the button, or pick a step, to see what happens there. This is a simplified illustration.</p>
+</div>
+</div></header>
+
+<main class="wrap">
+<section aria-label="Results">
+<ul class="stats">
+<li><strong>40%</strong>lower latency in KYC and Esign document processing</li>
+<li><strong>60%</strong>better Core Web Vitals through SSR, SSG and query tuning</li>
+<li><strong>30%</strong>lower infrastructure cost after moving to Cloud Run</li>
+<li><strong>50k+</strong>users served by applications I led</li>
+</ul>
+</section>
+
+<section id="work"><h2>Experience</h2>
+<div class="job"><div><h3>Groww</h3><p>SDE 2<br>Sept 2025 to present</p></div><ul class="pts">
+<li>Leading full stack development for the app team: onboarding, Demat account and KYC.</li>
+<li>Building React and React Native components for F&amp;O trading, Esign and Delta Journeys, backed by Node.js microservices on AWS.</li>
+<li>Designing PostgreSQL schemas for financial data and indexed MongoDB collections for activity tracking.</li></ul></div>
+<div class="job"><div><h3>Games24x7</h3><p>Software Engineer<br>March to Sept 2025</p></div><ul class="pts">
+<li>Built gaming interfaces in Next.js and TypeScript, with Node.js services for real-time game state.</li>
+<li>Maintained APIs for game sessions, leaderboards and player profiles.</li>
+<li>Moved backend services to GCP Cloud Run with auto-scaling.</li></ul></div>
+<div class="job"><div><h3>Ziroh Labs</h3><p>Senior Member of Technical Staff<br>Feb 2024 to March 2025</p></div><ul class="pts">
+<li>Led architecture for React, Next.js and Node.js applications.</li>
+<li>Designed REST and GraphQL APIs over PostgreSQL and MongoDB.</li>
+<li>Set up AWS infrastructure with CI/CD, and event-driven messaging with GCP Pub/Sub.</li></ul></div>
+<div class="job"><div><h3>Ziroh Labs</h3><p>Member Technical Staff<br>March 2022 to Jan 2024</p></div><ul class="pts">
+<li>Built 20+ reusable React components and Node.js modules for chat and mail.</li>
+<li>Shipped React Native apps and migrated legacy code to TypeScript.</li>
+<li>Reached 85% test coverage across components and API endpoints.</li></ul></div>
+</section>
+
+<section id="projects"><h2>Projects</h2><div class="projects">
+<details><summary><h3>Onboarding and KYC, Groww</h3><p>The path from a new user to a verified Demat account, on web and mobile.</p><span>Read how it works</span></summary><ul class="pts"><li>React and React Native front end with a Node.js backend and encrypted KYC storage on AWS RDS.</li><li>S3-triggered Lambda pipeline for Esign and verification, connected to third-party identity APIs.</li></ul></details>
+<details><summary><h3>Rummy Circle</h3><p>Real-money card gaming at Games24x7.</p><span>Read how it works</span></summary><ul class="pts"><li>Next.js interface and Express APIs, with Redis caching for leaderboards.</li><li>Containerised on Cloud Run with 99.9% uptime.</li></ul></details>
+<details><summary><h3>Zunu Chat</h3><p>Real-time messaging on web and mobile.</p><span>Read how it works</span></summary><ul class="pts"><li>Socket.io backend, MongoDB history and GCS media storage.</li><li>Pub/Sub fanout across devices, with logic shared between React and React Native.</li></ul></details>
+<details><summary><h3>Zunu Mail</h3><p>A desktop email client.</p><span>Read how it works</span></summary><ul class="pts"><li>React and Electron front end with Node.js APIs and PostgreSQL.</li><li>Attachments on S3 through pre-signed URLs, and Redis for sessions.</li></ul></details>
+</div></section>
+
+<section id="skills"><h2>Skills</h2><dl class="skills">
+<dt>Frontend</dt><dd>React, Next.js, React Native, TypeScript, JavaScript, Redux Toolkit, Zustand, React Query, Tailwind CSS, Material UI, SCSS</dd>
+<dt>Backend</dt><dd>Node.js, Express, REST, GraphQL, microservices, WebSockets</dd>
+<dt>Data</dt><dd>PostgreSQL, MongoDB, Redis, Prisma, Mongoose</dd>
+<dt>Cloud</dt><dd>AWS (EC2, S3, Lambda, RDS, CloudFront), GCP (Cloud Run, GCS, Pub/Sub), Docker, CI/CD</dd>
+<dt>Quality</dt><dd>Jest, Cypress, Web Vitals, Vite, Webpack, Git</dd>
+<dt>Education</dt><dd>B.Tech in Computer Science, Rajiv Gandhi Technical University, 2018 to 2022, GPA 8.43 out of 10</dd>
+</dl></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s talk.</h2>
+<p>Hiring for a full stack or frontend role? Send me a note.</p>
+<div class="btns"><a class="btn main" href="mailto:j3d6g2000@gmail.com">j3d6g2000@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/jalaj-gaur-8926321a4/">LinkedIn</a><a class="btn" href="https://github.com/catalyst789">GitHub</a></div>
+</div></footer>
+
+<script>
+const text=["The app captures the document and shows the user which step they’re on.","A Node.js service validates the request and starts the verification.","The file lands in S3, and the upload triggers the next step.","A Lambda function processes it and calls identity validation services.","The result is saved, so the user can carry on with their Demat account."];
+const nodes=[...document.querySelectorAll('.node')],out=document.getElementById('explain');
+let timers=[];
+function show(i){nodes.forEach((n,j)=>n.classList.toggle('on',i===j));out.textContent=text[i]}
+function stop(){timers.forEach(clearTimeout);timers=[]}
+nodes.forEach((n,i)=>n.onclick=()=>{stop();show(i)});
+document.getElementById('run').onclick=()=>{stop();text.forEach((_,i)=>timers.push(setTimeout(()=>show(i),i*1600)))};
+</script>
+</body>
+</html>
